@@ -1,6 +1,6 @@
 ---
 name: architectural-programming
-description: Turn a client's story, household needs, and site information into a coherent architectural brief with five distinct spatial-program options and black-and-white labeled diagrams. Use for early programming of houses, villas, apartments, and similar buildings.
+description: Turn a client's story, household needs, and site information into five architectural-program options, then develop the selected option into a dimensioned, editable 2D floor plan when requested. Use for houses, villas, apartments, and similar buildings.
 metadata:
   author: "Omar Negraoui"
   contact: "negraoui.omar.bim@gmail.com"
@@ -9,7 +9,7 @@ metadata:
 
 # Architectural Programming
 
-Translate the client's lived needs into an early architectural program. Use the client's story and routines to infer spatial needs, then make those needs visible as a room schedule, adjacency logic, and five alternative schematic arrangements. This is a programming and concept-planning task, not a permit-ready design.
+Translate the client's lived needs into an architectural program and, when requested, a developed 2D concept plan. Use the client's story and routines to infer spatial needs, then make those needs visible as a room schedule, adjacency logic, five alternative arrangements, and a dimensioned plan of the recommended option. The plan must be useful as a design-development basis while remaining distinct from permit or construction documents.
 
 ## Inputs
 
@@ -41,7 +41,21 @@ For each option provide:
 3. A surface schedule for the option: space name, quantity, unit area, subtotal, and basis/confidence. Separate interior usable floor area, circulation, and exterior areas where relevant; show subtotals by zone and an explicitly calculated total. Include required and optional spaces. If no measured plan or reliable area target is supplied, use preliminary ranges only when useful and label them as estimates.
 4. A short argument explaining why this option fits the client, its main advantage, and its main trade-off.
 
-Keep the five options comparable: use the same brief and state any assumption that differs. Do not silently drop a required space. Prefer an editable SVG or another vector diagram so labels, boundaries, and adjacency links stay precise. Do not rely on image generation for diagrams where exact room names or spatial relationships matter. If vector output is unavailable, make a clean text diagram or provide an editable drawing specification instead of pretending an image was created.
+Keep the five options comparable: use the same brief and state any assumption that differs. Do not silently drop a required space. The five option diagrams are for comparison; when the user asks for a usable plan, develop the strongest option into a detailed 2D floor plan instead of presenting a block diagram as the final deliverable. Select the option using stated criteria and explain the choice. If the best option is not clear, present the leading two and ask which to develop.
+
+## Developed 2D plan
+
+When a user asks for a usable, detailed, or CAD-ready plan, create an architectural floor plan with real room geometry and dimensions. Do not stop at labeled rectangles or an adjacency schematic.
+
+- Draw the plan to a stated scale when the dimensions support one. Use explicit units, a scale bar, overall building dimensions, and room dimensions. Keep the written area schedule consistent with the drawn geometry and recalculate totals after changes.
+- Show exterior and interior wall lines with stated provisional thicknesses, room names, clear circulation, door openings and swings, window openings, and basic furniture or fixtures where they clarify use. Add dimension strings, a legend, and a title block. Include north and a site boundary only when supported by a surveyed or dimensioned source.
+- Keep exterior areas such as terraces, courtyards, parking, and pools separate from interior floor area. Dimension them when they are part of the requested plan, and state when their position is only provisional.
+- Prefer editable vector and CAD outputs: SVG for clear review, DXF with explicit units and layers for further drafting, and a scaled PDF when available. Put walls, openings, dimensions, room labels, furniture, and site/context on separate, named layers where the format supports layers. Never describe a DXF as a DWG.
+- If a site plan, boundaries, north, setbacks, or entrance are missing, do not fabricate them or claim that the building fits the real plot. Continue with a dimensioned building plan on clearly stated assumptions when that remains useful, and identify what a survey is needed to verify.
+- Treat wall thicknesses, opening sizes, furniture, and dimensions as design assumptions unless they come from a supplied measured drawing or local requirement. Do not invent structural systems, code compliance, or construction details.
+- Do not use image generation for precise plans. If suitable vector/CAD output cannot be created in the available environment, provide a precise, editable drawing specification with coordinates and dimensions rather than calling a schematic an executable plan.
+
+The developed plan is a design-development concept, not a permit or construction set. Label its maturity and list the remaining checks, including measured site conditions, local planning rules, structure, drainage, and services, when relevant.
 
 ## Surface measurement and schedule
 
@@ -64,6 +78,7 @@ Present the result in this order:
 3. **Programme de base** — grouped spaces and their purpose, with a preliminary surface schedule and its measurement basis.
 4. **Cinq propositions** — each with its own diagram and argument.
 5. **Comparaison rapide** — a compact table showing each option's organizing idea, strongest benefit, and trade-off.
+6. **Plan 2D développé** — when requested, show the selected option as a dimensioned, editable floor plan, state its assumptions and maturity, and link the drawing files.
 
 Use the client's language by default. Keep the reasoning concise and specific to the client. Never present these early options as validated code compliance, detailed architectural plans, cost estimates, or engineering advice. Do not claim to know site constraints that were not supplied.
 

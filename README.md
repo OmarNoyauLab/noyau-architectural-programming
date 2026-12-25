@@ -1,6 +1,6 @@
 # Architectural Programming
 
-An Agent Skill for turning a client's story, household needs, and site information into an early architectural program with five spatial options and labeled diagrams.
+An Agent Skill for turning a client's story, household needs, and site information into five spatial options, then developing the selected option into a dimensioned, editable 2D floor plan when requested.
 
 Created by **Omar Negraoui** · [Contact](mailto:negraoui.omar.bim@gmail.com)
 
